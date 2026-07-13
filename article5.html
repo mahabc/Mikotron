@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Revit Text Note Modifications</title>
+  <link rel="icon" href="./favicon.png">
+  <link rel="stylesheet" href="./dyno.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="header-placeholder"></div>
+  <main>
+    <article class="workflows-article" id="article1">
+        <h2>Revit Text Note Modifications</h2>
+        <img
+            src="./resources/noteModifications1.png"
+            alt="Dynamo Workflows"
+            class="article-img"
+        >
+        <p>When working with Revit text notes you may find that the built in "Find and Replace" tool does not cover all your needs. Currently you can only replace text within the manually selected notes. This dynamo script allows you to filter text notes based on their type and content, round numbers, add prefix, add suffix and replace content in bulk.</p>
+        <img
+            src="./resources/noteModifications.png"
+            alt="Dynamo Workflows"
+            class="article-img"
+        >
+        <p>We begin by selecting the text note type we would like to modify. Below we can see the list of Text Note Type Names with their corresponging index numbers. Select the desired type py typing its intex number into the Integer Slider node. <img
+            src="./resources/noteModifications2.png"
+            alt="Dynamo Workflows"
+            class="article-img"
+        >
+        <p>If you are only interested in modifying text notes that include specific content (text) type the desired content into the string node below:<img
+            src="./resources/noteModifications3.png"
+            alt="Dynamo Workflows"
+            class="article-img"
+        >
+        <p>Once the list of your text notes has been selected you can move on to modifying the text itself. If you are filtering by content remember to set the "Filter By Content" node to "True". The rest is quire self explanatory. You will find 4 options: "Set Number Precision", "Add Prefix", "Add Suffix", and "Replace".<img
+            src="./resources/noteModifications1.png"
+            alt="Dynamo Workflows"
+            class="article-img"
+        >
+        <p>Hopefully this script will help you save time and effort in editing your Revit text notes. If you have any questions or feedback, feel free to reach out! You can download the script by clicking the button below or by pulling it from my GitHub repository.</p>
+        
+        <a href="./resources/noteModifications.zip" class="btn-download" download>Download Solution</a>
+      </article>
+  </main>
+
+  <div id="lightbox">
+        <span id="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+  </div>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6b072bca14b543a98830c12a4a739230"}'></script>
+  <div id="footer-placeholder"></div>
+  <script src="./footer.js" defer></script>
+  <script src="./header.js" defer></script>
+</body>
+    
+</html>
