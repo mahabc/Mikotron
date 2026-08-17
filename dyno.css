@@ -341,7 +341,7 @@ footer a{
     color:var(--font-light);
     font-size:var(--font-medium);
     height:100%;
-    padding:var(--padding-medium);
+    padding:var(--padding-small);
     width:10vw;
     text-align: center;
     border-radius:var(--nav-border-radius);
@@ -434,7 +434,10 @@ footer a{
     color:var(--font-light);
     font-size:var(--font-medium);
     height:100%;
-    padding:var(--padding-medium);
+    padding-left:var(--padding-small);
+    padding-right:var(--padding-small);
+    padding-top:var(--padding-medium);
+    padding-bottom:var(--padding-medium);
     width:10vw;
     text-align: center;
     border-radius:var(--nav-border-radius);
